@@ -33,9 +33,9 @@ clean-targets: # directories to be removed by `dbt clean`
 # files using the `{{ config(...) }}` macro.
 models:
   dbt_hypermarche:
-    +database: |
-        {%- if target.name == "prod"  -%} BIKESHARE
-        {%- else -%} BIKESHARE_DEV {%- endif -%}
+    # +database: |
+    #     {%- if target.name == "prod"  -%} BIKESHARE
+    #     {%- else -%} BIKESHARE_DEV {%- endif -%}
     +materialized: table
     +persist_docs:
       relation: true

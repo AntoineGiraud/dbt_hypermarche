@@ -7,6 +7,8 @@
 dbt/target/
 dbt/dbt_packages/
 dbt/logs/
+logs/
+
 
 # data artefacts
 *.db
