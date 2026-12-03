@@ -4,6 +4,6 @@
     {%- else -%} {{ custom_schema_name | trim }}
     {%- endif -%}
 
-    {%- if target.name != "prod" -%} _{{ target.name }} {%- endif -%}
+    {# {%- if target.name != "prod" -%} _{{ target.name }} {%- endif -%} #}
 
 {%- endmacro %}
