@@ -19,3 +19,4 @@ dbt/logs/
 # data folders
 input/rentals_v*
 output/*
+*.log
