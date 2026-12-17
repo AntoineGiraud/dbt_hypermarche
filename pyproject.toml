@@ -17,6 +17,7 @@ dev = [
     "ty>=0.0.86",                      # typage python
     "shandy-sqlfmt[jinjafmt]>=0.28.2", # formatage sql
     "dbt-colibri>=0.3.7",              # lineage colonne
+    "duckdb-cli>=2.0.1",
 ]
 
 [tool.sqlfmt]
