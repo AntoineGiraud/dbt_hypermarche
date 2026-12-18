@@ -114,6 +114,7 @@ Norme [conventional commit](https://www.conventionalcommits.org/en/v1.0.0/) : `<
   - télécharge les dépendances / extensions python
 - `.venv/Scripts/activate.ps1` (unix `source .venv/bin/activate`)\
   rendre **dbt** disponible dans le terminal
+- ⚠️ **Toutes les commandes dbt se lancent depuis le dossier `dbt/`** (`cd dbt`) : `dbt_project.yml` et `profiles.yml` y sont, et le chemin de la base duckdb y est relatif — lancé ailleurs, dbt crée une base `.db` vide à côté **sans prévenir**
 - `code .` ouvrir dans VS Code le répertoire courrant
 
 ## 🧪 Développement

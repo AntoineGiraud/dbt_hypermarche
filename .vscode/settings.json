@@ -4,7 +4,9 @@
     "git.enableSmartCommit": true,
     "files.autoSave": "afterDelay",
     // dbt stuff
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
     "dbt.enableNewLineagePanel": true,
+    "dbt.allowListFolders": ["dbt"],
     "files.associations": {
         "*.sql": "jinja-sql",
         "*.yml": "jinja-yaml",
