@@ -1,10 +1,10 @@
 sources:
   - name: hypermarche
-    meta:
+    config:
       external_location: "read_csv('https://github.com/AntoineGiraud/dbt_hypermarche/raw/refs/heads/main/input/{name}.csv', header=true, all_varchar=true)"
     tables:
       - name: achats
-        meta:
+        config:
           external_location: "read_csv('../input/{name}.csv', header=true, all_varchar=true)"
         description: Liste des commandes & du détail des articles
       - name: retours

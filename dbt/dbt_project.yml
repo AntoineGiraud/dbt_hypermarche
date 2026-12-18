@@ -9,7 +9,8 @@ config-version: 2
 profile: "dbt_hypermarche"
 
 flags:
-  send_anonymous_usage_stats: False
+  send_anonymous_usage_stats: false
+  require_generic_test_arguments_property: true
 
 # These configurations specify where dbt should look for different types of files.
 # The `model-paths` config, for example, states that models in this project can be
